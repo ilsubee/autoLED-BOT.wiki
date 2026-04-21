@@ -2,13 +2,8 @@
 ***
 * ## MATERIALI
 ***
-1.  Fili di rame
-2.  Batteria x3
-3.  Type-c modulo di ricarica x2
-4.  Remote control receiver board
-5.  Bacchettine di ferro 100mm
-6.  Motore Dc gear x2
-7.  FPV camera modulo
-8.  3w Leds x2
-9.  56 ohm Resistori
- 10.  Interruttore
+1. arduino
+2. sensore a infrarossi
+3. bradeboard
+4. motore servo
+5. cavi jumper 
