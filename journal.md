@@ -1,8 +1,8 @@
 #Journal Settimanale  
 settimana 1 
  10 Marzo 
-Cartolano: Analisi componenti e creazione repository GitHub 
-Giannini: creazione lista materiali 3 e documentazione iniziale 
+ Cartolano: Analisi componenti e creazione repository GitHub 
+ Giannini: creazione lista materiali 3 e documentazione iniziale 
 
 settimana 2  
  17 Marzo  
