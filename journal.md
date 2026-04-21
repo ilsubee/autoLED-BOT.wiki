@@ -1,8 +1,17 @@
 #Journal Settimanale 
 settimana 1
- 1-7 Aprile 
-Cartolano: Analisi componenti e creazione lista materiali 
-Giannini: 
+ 10 Marzo 
+Cartolano: Analisi componenti e creazione repository GitHub 
+Giannini: creazione lista materiali 3 e documentazione iniziale
 
 settimana 2 
- 8-14 Aprile 
+ 17 Marzo 
+ abbiamo recuperato i materiali nel laboratorio di tipsit
+
+settimana 3 
+ 24 Marzo 
+ 
+
+settimana 4
+ 31 Marzo
+ 
