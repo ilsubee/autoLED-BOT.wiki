@@ -1,12 +1,12 @@
-#Journal Settimanale 
-settimana 1
+#Journal Settimanale  
+settimana 1 
  10 Marzo 
 Cartolano: Analisi componenti e creazione repository GitHub 
-Giannini: creazione lista materiali 3 e documentazione iniziale
+Giannini: creazione lista materiali 3 e documentazione iniziale 
 
-settimana 2 
- 17 Marzo 
- abbiamo recuperato i materiali nel laboratorio di tipsit
+settimana 2  
+ 17 Marzo  
+ abbiamo recuperato i materiali nel laboratorio di tipsit 
 
 settimana 3 
  24 Marzo 
