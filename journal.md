@@ -1,17 +1,14 @@
 #Journal Settimanale  
 settimana 1 
- 10 Marzo 
+ 21 - 22 aprile
  Cartolano: Analisi componenti e creazione repository GitHub 
- Giannini: creazione lista materiali 3 e documentazione iniziale 
+ Giannini: creazione lista materiali e documentazione iniziale 
 
 settimana 2  
- 17 Marzo  
- abbiamo recuperato i materiali nel laboratorio di tipsit 
+ 28 aprile 
+ Cartolano e Giannini: assemblaggio del circuito e creazione codice
 
 settimana 3 
- 24 Marzo 
- 
-
-settimana 4
- 31 Marzo
+ 5 maggio
+ Cartolano e Giannini: inserimento codice in arduino e test di funzionamento
  
