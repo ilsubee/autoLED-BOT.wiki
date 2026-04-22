@@ -8,3 +8,8 @@
 4. motore servo
 5. cavi jumper 
 6. cartone
+
+***
+VIDEO
+***
+Per il nostro progetto abbiamo preso ispirazione da questo video su youtube : https://youtu.be/t8LW5Po9jMk
