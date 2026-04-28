@@ -7,7 +7,7 @@
 3. bradeboard
 4. motore servo
 5. cavi jumper 
-6. cartone
+6. cartone / stampa 3d
 
 ***
 * ## VIDEO
