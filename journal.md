@@ -27,6 +27,7 @@ Giannini : assemblaggio del circuito
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 settimana 4 
+
 12 maggio
 
 Cartolano e Giannini: inserimento codice in Arduino e test di funzionamento
