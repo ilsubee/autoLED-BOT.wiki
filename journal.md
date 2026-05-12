@@ -12,16 +12,24 @@ settimana 2
   
 28 aprile 
 
- Cartolano e Giannini: assemblaggio del circuito e creazione codice
+ Cartolano e Giannini: progettazione del circuito e creazione codice
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 settimana 3
- 
+
 5 maggio
 
- Cartolano e Giannini: inserimento codice in arduino e test di funzionamento
+Cartolano : sistemazione codice
+Giannini : assemblaggio del circuito
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+settimana 4 
+12 maggio
+
+Cartolano e Giannini: inserimento codice in Arduino e test di funzionamento
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
