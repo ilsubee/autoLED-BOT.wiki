@@ -34,4 +34,16 @@ Cartolano e Giannini: inserimento codice in Arduino e test di funzionamento
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
- 
+ settimana 5
+
+19 maggio
+
+Cartolano e Giannini: inserimento codice in Arduino e test di funzionamento
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+settimana 6
+
+26 maggio
+
+Cartolano e Giannini : espsozione
